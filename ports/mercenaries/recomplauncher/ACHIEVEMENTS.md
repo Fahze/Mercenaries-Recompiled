@@ -30,14 +30,17 @@ the PDA, not at the exact capture; their descriptions say so.
 
 ## Achievements
 
-| # | Title | Points | Rule |
+| # | Title (French / English; descriptions in English) | Points | Rule |
 | --- | --- | --- | --- |
-| 1 | Premier million | 5 | money >= 1,000,000 (measured) |
-| 2 | Dix millions | 10 | money >= 10,000,000 (measured) |
-| 3 | Vingt-cinq millions | 25 | money >= 25,000,000 (measured) |
-| 4-7 | As de trèfle / carreau / cœur / pique | 10, 10, 10, 50 (win) | that ace's status >= 2 |
-| 8-11 | Trèfles / Carreaux / Cœurs / Piques au complet | 10, 10, 10, 25 | the suit's 13 statuses >= 2 |
-| 12 | Le jeu de 52 | 50 | all 52 statuses >= 2 |
+| 1 | Premier million / First Million | 5 | money >= 1,000,000 (measured) |
+| 2 | Dix millions / Ten Million | 10 | money >= 10,000,000 (measured) |
+| 3 | Vingt-cinq millions / Twenty-Five Million | 25 | money >= 25,000,000 (measured) |
+| 4-6 | As de trèfle / carreau / cœur (Ace of Clubs / Diamonds / Hearts) | 10 each, progression | that ace's status >= 2 |
+| 7 | As de pique / Ace of Spades | 50, win | that ace's status >= 2 |
+| 8-11 | Trèfles / Carreaux / Cœurs / Piques au complet (Clubs / Diamonds / Hearts / Spades Complete) | 10, 10, 10, 25 | the suit's 13 statuses >= 2 |
+| 12 | Le jeu de 52 / The Full Deck | 50 | all 52 statuses >= 2 |
+
+The list format has no per-language fields, so titles carry both languages.
 
 Verified in RecompLauncher on the EU-FR disc: 1, 4 and 8 unlocked (Ranked)
 on a save with the Clubs completed and more than one million dollars.

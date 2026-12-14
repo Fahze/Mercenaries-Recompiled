@@ -6,89 +6,89 @@
   "achievements": [
     {
       "id": 1,
-      "title": "Premier million",
-      "description": "Posséder 1 000 000 $",
+      "title": "Premier million / First Million",
+      "description": "Own $1,000,000",
       "points": 5,
       "trigger": "I:0xX322DB8_I:0xX998_M:fFac4>=f1000000.0"
     },
     {
       "id": 2,
-      "title": "Dix millions",
-      "description": "Posséder 10 000 000 $",
+      "title": "Dix millions / Ten Million",
+      "description": "Own $10,000,000",
       "points": 10,
       "trigger": "I:0xX322DB8_I:0xX998_M:fFac4>=f10000000.0"
     },
     {
       "id": 3,
-      "title": "Vingt-cinq millions",
-      "description": "Posséder 25 000 000 $",
+      "title": "Vingt-cinq millions / Twenty-Five Million",
+      "description": "Own $25,000,000",
       "points": 25,
       "trigger": "I:0xX322DB8_I:0xX998_M:fFac4>=f25000000.0"
     },
     {
       "id": 4,
-      "title": "As de trèfle",
-      "description": "Capturer ou éliminer l'As de trèfle (se débloque à l'ouverture du PDA)",
+      "title": "As de trèfle / Ace of Clubs",
+      "description": "Capture or kill the Ace of Clubs (unlocks when you open the PDA)",
       "points": 10,
       "type": "progression",
       "trigger": "0xX351194>=2"
     },
     {
       "id": 5,
-      "title": "As de carreau",
-      "description": "Capturer ou éliminer l'As de carreau (se débloque à l'ouverture du PDA)",
+      "title": "As de carreau / Ace of Diamonds",
+      "description": "Capture or kill the Ace of Diamonds (unlocks when you open the PDA)",
       "points": 10,
       "type": "progression",
       "trigger": "0xX35139C>=2"
     },
     {
       "id": 6,
-      "title": "As de cœur",
-      "description": "Capturer ou éliminer l'As de cœur (se débloque à l'ouverture du PDA)",
+      "title": "As de cœur / Ace of Hearts",
+      "description": "Capture or kill the Ace of Hearts (unlocks when you open the PDA)",
       "points": 10,
       "type": "progression",
       "trigger": "0xX3515A4>=2"
     },
     {
       "id": 7,
-      "title": "As de pique",
-      "description": "Capturer ou éliminer l'As de pique (se débloque à l'ouverture du PDA)",
+      "title": "As de pique / Ace of Spades",
+      "description": "Capture or kill the Ace of Spades (unlocks when you open the PDA)",
       "points": 50,
       "type": "win",
       "trigger": "0xX3517AC>=2"
     },
     {
       "id": 8,
-      "title": "Trèfles au complet",
-      "description": "Capturer ou éliminer les 13 cartes de trèfle (se débloque à l'ouverture du PDA)",
+      "title": "Trèfles au complet / Clubs Complete",
+      "description": "Capture or kill all 13 Clubs cards (unlocks when you open the PDA)",
       "points": 10,
       "trigger": "0xX350FB4>=2_0xX350FDC>=2_0xX351004>=2_0xX35102C>=2_0xX351054>=2_0xX35107C>=2_0xX3510A4>=2_0xX3510CC>=2_0xX3510F4>=2_0xX35111C>=2_0xX351144>=2_0xX35116C>=2_0xX351194>=2"
     },
     {
       "id": 9,
-      "title": "Carreaux au complet",
-      "description": "Capturer ou éliminer les 13 cartes de carreau (se débloque à l'ouverture du PDA)",
+      "title": "Carreaux au complet / Diamonds Complete",
+      "description": "Capture or kill all 13 Diamonds cards (unlocks when you open the PDA)",
       "points": 10,
       "trigger": "0xX3511BC>=2_0xX3511E4>=2_0xX35120C>=2_0xX351234>=2_0xX35125C>=2_0xX351284>=2_0xX3512AC>=2_0xX3512D4>=2_0xX3512FC>=2_0xX351324>=2_0xX35134C>=2_0xX351374>=2_0xX35139C>=2"
     },
     {
       "id": 10,
-      "title": "Cœurs au complet",
-      "description": "Capturer ou éliminer les 13 cartes de cœur (se débloque à l'ouverture du PDA)",
+      "title": "Cœurs au complet / Hearts Complete",
+      "description": "Capture or kill all 13 Hearts cards (unlocks when you open the PDA)",
       "points": 10,
       "trigger": "0xX3513C4>=2_0xX3513EC>=2_0xX351414>=2_0xX35143C>=2_0xX351464>=2_0xX35148C>=2_0xX3514B4>=2_0xX3514DC>=2_0xX351504>=2_0xX35152C>=2_0xX351554>=2_0xX35157C>=2_0xX3515A4>=2"
     },
     {
       "id": 11,
-      "title": "Piques au complet",
-      "description": "Capturer ou éliminer les 13 cartes de pique (se débloque à l'ouverture du PDA)",
+      "title": "Piques au complet / Spades Complete",
+      "description": "Capture or kill all 13 Spades cards (unlocks when you open the PDA)",
       "points": 25,
       "trigger": "0xX3515CC>=2_0xX3515F4>=2_0xX35161C>=2_0xX351644>=2_0xX35166C>=2_0xX351694>=2_0xX3516BC>=2_0xX3516E4>=2_0xX35170C>=2_0xX351734>=2_0xX35175C>=2_0xX351784>=2_0xX3517AC>=2"
     },
     {
       "id": 12,
-      "title": "Le jeu de 52",
-      "description": "Capturer ou éliminer les 52 cartes du jeu (se débloque à l'ouverture du PDA)",
+      "title": "Le jeu de 52 / The Full Deck",
+      "description": "Capture or kill all 52 cards of the deck (unlocks when you open the PDA)",
       "points": 50,
       "trigger": "0xX350FB4>=2_0xX350FDC>=2_0xX351004>=2_0xX35102C>=2_0xX351054>=2_0xX35107C>=2_0xX3510A4>=2_0xX3510CC>=2_0xX3510F4>=2_0xX35111C>=2_0xX351144>=2_0xX35116C>=2_0xX351194>=2_0xX3511BC>=2_0xX3511E4>=2_0xX35120C>=2_0xX351234>=2_0xX35125C>=2_0xX351284>=2_0xX3512AC>=2_0xX3512D4>=2_0xX3512FC>=2_0xX351324>=2_0xX35134C>=2_0xX351374>=2_0xX35139C>=2_0xX3513C4>=2_0xX3513EC>=2_0xX351414>=2_0xX35143C>=2_0xX351464>=2_0xX35148C>=2_0xX3514B4>=2_0xX3514DC>=2_0xX351504>=2_0xX35152C>=2_0xX351554>=2_0xX35157C>=2_0xX3515A4>=2_0xX3515CC>=2_0xX3515F4>=2_0xX35161C>=2_0xX351644>=2_0xX35166C>=2_0xX351694>=2_0xX3516BC>=2_0xX3516E4>=2_0xX35170C>=2_0xX351734>=2_0xX35175C>=2_0xX351784>=2_0xX3517AC>=2"
     }
