@@ -103,7 +103,10 @@ Write-Host "Install folder: $InstallDir"
 if (-not (Test-Path -LiteralPath $IsoPath -PathType Leaf)) {
     Stop-Setup "Disc image not found: $IsoPath" 2
 }
-$IsoPath = (Resolve-Path -LiteralPath $IsoPath).Path
+# ProviderPath, not Path: for a network share Path is provider-qualified
+# ("Microsoft.PowerShell.Core\FileSystem::\\server\share\..."), which
+# [IO.Path]::GetFullPath in Build-From-Iso.ps1 rejects.
+$IsoPath = (Resolve-Path -LiteralPath $IsoPath).ProviderPath
 Write-Host "Disc image: $IsoPath"
 
 # --- Build tools -----------------------------------------------------------
@@ -194,11 +197,14 @@ $milestones = @(
     @{ Pattern = "mercenaries_recomp\.vcxproj ->"; Fraction = 0.88; Text = "Finishing the build" }
 )
 $reached = 0.15
+$unsupportedDisc = $false
 $ErrorActionPreference = "Continue"
 & powershell.exe -NoProfile -ExecutionPolicy Bypass -File $buildScript `
     -IsoPath $IsoPath -GameDirectory $extracted 2>&1 | ForEach-Object {
     $line = "$_"
     Write-Host $line
+    # Extract-Game.ps1 / Recompile.ps1 reject any other XBE with this text.
+    if ($line -match "Unsupported default\.xbe revision") { $unsupportedDisc = $true }
     foreach ($milestone in $milestones) {
         if ($milestone.Fraction -gt $reached -and $line.Trim() -match $milestone.Pattern) {
             $reached = $milestone.Fraction
@@ -209,7 +215,11 @@ $ErrorActionPreference = "Continue"
 $buildExit = $LASTEXITCODE
 $ErrorActionPreference = "Stop"
 if ($buildExit -ne 0) {
-    Stop-Setup "The build failed (exit code $buildExit). Only the USA and EU-FR (France) retail discs are supported."
+    # Only blame the disc when the pipeline actually rejected its XBE.
+    if ($unsupportedDisc) {
+        Stop-Setup "This disc image is not a supported release. Only the USA and EU-FR (France) retail discs are supported."
+    }
+    Stop-Setup "The build failed (exit code $buildExit). The reason is the last error above in this log."
 }
 $binDir = Join-Path $sourceDir "build\mercenaries\bin\Release"
 foreach ($required in @("mercenaries_recomp.exe", "Mercenaries Recompiled.exe")) {
