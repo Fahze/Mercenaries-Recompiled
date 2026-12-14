@@ -9,7 +9,6 @@
       "title": "Premier million",
       "description": "Posséder 1 000 000 $",
       "points": 5,
-      "type": "progression",
       "trigger": "I:0xX322DB8_I:0xX998_M:fFac4>=f1000000.0"
     },
     {
@@ -17,7 +16,6 @@
       "title": "Dix millions",
       "description": "Posséder 10 000 000 $",
       "points": 10,
-      "type": "progression",
       "trigger": "I:0xX322DB8_I:0xX998_M:fFac4>=f10000000.0"
     },
     {
